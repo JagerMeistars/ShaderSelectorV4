@@ -416,9 +416,8 @@ my_effects_datapack/
 ```json
 {
     "pack": {
-        "min_format": [97, 1],
-        "max_format": [97, 1],
-        "min_format": 92,
+        "min_format": [129, 0],
+        "max_format": [129, 0],
         "description": "Shader effects controller"
     }
 }
@@ -615,7 +614,7 @@ void main() {
 {
     "_comment": "My custom blur effect",
     "fragment_shader": "shader_selector:post/my_effect",
-    "vertex_shader": "minecraft:core/screenquad",
+    "vertex_shader": "minecraft:core/screentriangle",
     "inputs": [
         {
             "sampler_name": "Main",

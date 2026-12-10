@@ -1,13 +1,13 @@
 {
   "pack": {
     "min_format": [
-      97,
-      1
+      104,
+      0
     ],
     "max_format": [
-      97,
-      1
+      104,
+      0
     ],
-    "description": "ShaderSelector v4 — Minecraft 26.3\nFork by JagerMeistars"
+    "description": "ShaderSelector v4 — Minecraft 26.4\nFork by JagerMeistars"
   }
 }

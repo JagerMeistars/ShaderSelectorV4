@@ -5,7 +5,7 @@
     },
     "passes": [
         {
-            "vertex_shader": "minecraft:core/screenquad",
+            "vertex_shader": "minecraft:core/screentriangle",
             "fragment_shader": "minecraft:post/entity_sobel",
             "inputs": [
                 {
@@ -16,7 +16,7 @@
             "output": "swap"
         },
         {
-            "vertex_shader": "minecraft:core/screenquad",
+            "vertex_shader": "minecraft:core/screentriangle",
             "fragment_shader": "minecraft:post/entity_outline_box_blur",
             "inputs": [
                 {
@@ -42,7 +42,7 @@
             }
         },
         {
-            "vertex_shader": "minecraft:core/screenquad",
+            "vertex_shader": "minecraft:core/screentriangle",
             "fragment_shader": "minecraft:post/entity_outline_box_blur",
             "inputs": [
                 {
@@ -68,7 +68,7 @@
             }
         },
         {
-            "vertex_shader": "minecraft:core/screenquad",
+            "vertex_shader": "minecraft:core/screentriangle",
             "fragment_shader": "shader_selector:post/internal/remove_glowing",
             "inputs": [
                 {
@@ -85,7 +85,7 @@
             "output": "final"
         },
         {
-            "vertex_shader": "minecraft:core/screenquad",
+            "vertex_shader": "minecraft:core/screentriangle",
             "fragment_shader": "minecraft:post/blit",
             "inputs": [
                 {

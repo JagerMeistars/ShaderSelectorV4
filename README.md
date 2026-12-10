@@ -2,7 +2,7 @@
 
 An easy framework for sending information to post processing shaders using commands in Minecraft.
 
-Targets Minecraft **26.3 release**, resource format **97.1**.
+Targets Minecraft **26.4 release** (resource format **104.0**) with **Vulkan**.
 
 ## What is this used for?
 
@@ -144,7 +144,7 @@ The `<operation>` parameter controls how the channel's value follows the target:
 
 This framework is based on a [previous version](https://github.com/HalbFettKaese/ShaderSelectorV3). That version had been extracted into its own repository and popularized by [CloudWolfYT](https://github.com/CloudWolfYT) to create [ShaderSelectorV2](https://github.com/CloudWolfYT/ShaderSelectorV2). ShaderSelectorV3 was a complete rewrite, and V4 continues with these notable changes across versions:
 
-* V2 used the post shader format from before Minecraft 1.21.2; V3 was developed in 24w38a (a 1.21.2 snapshot); V4 targets 26.3 release (resource format 97.1; updated from 26.2, which introduced the reversed depth buffer). In 26.3 the vanilla `post_effect/transparency.json` chain was replaced by engine-side OIT (order-independent transparency), so the framework now hooks the always-on `minecraft:end_of_frame` post effect and reads its marker particles back out of `minecraft:main` (the core `particle` shader was also ported to the new OIT branches).
+* V2 used the post shader format from before Minecraft 1.21.2; V3 was developed in 24w38a (a 1.21.2 snapshot); V4 was updated for 26.3 (resource format 97.1; updated from 26.2, which introduced the reversed depth buffer). In 26.3 the vanilla `post_effect/transparency.json` chain was replaced by engine-side OIT (order-independent transparency), so the framework now hooks the always-on `minecraft:end_of_frame` post effect and reads its marker particles back out of `minecraft:main` (the core `particle` shader was also ported to the new OIT branches).
 * The data sampler has a changed layout.
 * Interpolation counts in real time instead of frames (`rate` is in `units/second` instead of `units/frame`).
 * Every channel saves how much time passed since its target value was last changed.

@@ -22,13 +22,13 @@ layout(location = 5) flat in ivec4 iColor;
 layout(location = 6) flat in ivec2 markerPixel;
 
 vec4 calculateFinalColor(vec4 color) {
+    color = apply_fog(color, sphericalVertexDistance, cylindricalVertexDistance, FogEnvironmentalStart, FogEnvironmentalEnd, FogRenderDistanceStart, FogRenderDistanceEnd, FogColor);
+
     #ifdef OIT_ACCUMULATE
     color = sampleColorForAccumulation(color);
-    vec4 fogColor = vec4(FogColor.rgb * color.a, FogColor.a);
-    #else
-    vec4 fogColor = FogColor;
     #endif
-    return apply_fog(color, sphericalVertexDistance, cylindricalVertexDistance, FogEnvironmentalStart, FogEnvironmentalEnd, FogRenderDistanceStart, FogRenderDistanceEnd, fogColor);
+
+    return color;
 }
 
 void main() {
@@ -43,6 +43,9 @@ void main() {
             #ifdef OIT_ALPHA_ONLY
             executeAlphaOnlyPhase(gl_FragCoord.z, 1.0);
             #else
+            #if defined(OIT_ACCUMULATE) && defined(RENDERPEARL_EXPLICIT_DEPTH_INVARIANCE)
+            gl_FragDepth = gl_FragCoord.z;
+            #endif
             fragColor = vec4(iColor.rgb, 255) / 255.0;
             #endif
         } else {
