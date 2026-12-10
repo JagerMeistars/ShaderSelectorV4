@@ -2,7 +2,10 @@
 
 An easy framework for sending information to post processing shaders using commands in Minecraft.
 
-Targets Minecraft **26.4 release** (resource format **104.0**) with **Vulkan**.
+Requires Minecraft Java Edition **26.4** and **Vulkan** (resource pack format **104.0**).
+Tested in vanilla and with **Sodium 0.9.4**, with Improved Transparency enabled and disabled.
+
+Download `shaderselector.zip` from the [26.4 release](https://github.com/JagerMeistars/ShaderSelectorV4/releases/tag/26.4) and enable it as a resource pack.
 
 ## What is this used for?
 
